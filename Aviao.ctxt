@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=Aviao
+comment0.text=\r\n\ Escreva\ a\ descri\u00E7\u00E3o\ da\ classe\ Aviao\ aqui.\r\n\ \r\n\ @author\ (seu\ nome)\ \r\n\ @version\ (n\u00FAmero\ de\ vers\u00E3o\ ou\ data)\r\n
+comment1.params=marca\ modelo\ capacidade\ minimoHoras
+comment1.target=Aviao(java.lang.String,\ java.lang.String,\ int,\ int)
+comment2.params=tempo
+comment2.target=void\ voar(int)
+comment2.text=\r\n\ Exemplo\ de\ m\u00E9todo\ -\ substitua\ este\ coment\u00E1rio\ pelo\ seu\ pr\u00F3prio\r\n\ \r\n\ @param\ \ y\ \ \ exemplo\ de\ um\ par\u00E2metro\ de\ m\u00E9todo\r\n\ @return\ \ \ \ \ a\ soma\ de\ x\ com\ y\ \r\n
+comment3.params=pilotoCandidato
+comment3.target=boolean\ inserirPiloto(Piloto)
+comment4.params=
+comment4.target=java.lang.String\ toString()
+numComments=5
